@@ -7,7 +7,7 @@ This project was created during [GISH](https://gish.com/) 2021 in response to it
 
 I felt more confident applying my programming skills toward this task rather than relying on pure artistic ability. As a result I spent a couple days during the hunt writing the initial version of this app. Its purpose is calculating how to recreate a digital image by routing thread around a circle of nails.
 
-[GISH](https://gish.com/) was created by [Supernatural](https://en.wikipedia.org/wiki/Supernatural_(American_TV_series)) actor [Misha Collins](https://en.wikipedia.org/wiki/Misha_Collins). I therefore chose to attempt reproducing an image of his character, [Castiel](https://en.wikipedia.org/wiki/Castiel_(Supernatural)).
+[GISH](https://gish.com/) was created by [Supernatural](https://en.wikipedia.org/wiki/Supernatural_(American_TV_series)) actor [Misha Collins](https://en.wikipedia.org/wiki/Misha_Collins). I therefore chose to reproduce an image of his character, [Castiel](https://en.wikipedia.org/wiki/Castiel_(Supernatural)).
 ![Image of the Supernatural character Castiel](https://github.com/DBellhorn/GishThreadArt/blob/master/assets/castiel_4.jpg)
 
 My initial test to produce a set of nail wrapping directions was estimated to complete after running for about two days. This was unacceptable since I wanted to iterate through several versions continuously improving the results, and there was a hard deadline for [GISH](https://gish.com/) submissions at the end of the week. A quick optimization pass brought calculation time down to the 20-30 minute range. That seemed acceptable for the immediate goal.
