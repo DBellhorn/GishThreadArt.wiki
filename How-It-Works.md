@@ -32,6 +32,7 @@ Then we repeat all those same steps beginning with the nail at the end of our se
 ![Original photo and resulting thread drawing](https://github.com/DBellhorn/GishThreadArt/blob/master/assets/comparison.jpg)
 **Left:** Original image.    **Right:** One of my first successful tests.
 
+# Threads
 ## Line Definitions
 The preview image is designed to simulate what actual thread stretched across a frame.  A copy can be saved at this point if you simply wanted a virtual version, but our real prize is a simple text file containing all nail IDs in order of thread connections.
 
@@ -89,6 +90,7 @@ A combo box limits available nail counts to values based on easily divisible deg
 
 Converting the UI to a text box allowing arbitrary numbers as with the other fields is relatively low risk.  Ideally this would be accompanied by additional error checking.  Spending time testing that functionality was not deemed worth the trade off, but it is likely one of the first enhancements included in future versions.
 
+# Optimizations
 ## Impossible Paths
 Another optimization is ignoring paths which are impossible to duplicate with physical thread and nails.  This becomes a potential issue when connecting any nails not directly neighboring each other.  Thread wrap directionality is once again a relevant factor.  Start and end points on nails’ sides closest to the frame center always have sufficient clearance.
 
