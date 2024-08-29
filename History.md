@@ -5,6 +5,8 @@ The [Greatest International Scavenger Hunt (GISH)](https://gish.com/) is an annu
 This project was created during [GISH](https://gish.com/) 2021 in response to item #64:
 > On Supernatural, they always said, “Don’t pull the thread!” We say pull the thread. Create a portrait of a Supernatural character out of a single thread, in the style of Slovenian artist [Cvern](https://www.instagram.com/cvernart/).
 
+There is always some interpretation of item descriptions required.  In this case I chose to go literal.  Start by hammering nails into a piece of wood following a circular pattern. Then wrap a long length of thread around those nails to create an image.
+
 I felt more confident applying my programming skills toward this task rather than relying on pure artistic ability. As a result I spent a couple days during the hunt writing the initial version of this app. Its purpose is calculating how to recreate a digital image by routing thread around a circle of nails.
 
 [GISH](https://gish.com/) was created by [Supernatural](https://en.wikipedia.org/wiki/Supernatural_(American_TV_series)) actor [Misha Collins](https://en.wikipedia.org/wiki/Misha_Collins). I therefore chose to reproduce an image of his character, [Castiel](https://en.wikipedia.org/wiki/Castiel_(Supernatural)).
@@ -17,4 +19,4 @@ By the end of [GISH](https://gish.com), I was getting pretty decent results.
 
 Sadly I reached this point only one hour before the [GISH](https://gish.com) submission deadline. I had performed some initial work on construction of a circular frame of nails while waiting for calculations to complete. Unfortunately there was not enough time remaining to finish construction and actually wrap the thread. Instead I simply used a screenshot of my application.
 
-After completion of [GISH](https://gish.com) 2021, I was able to dedicate additional time toward improving my application. Further optimization brought execution time down to a couple minutes. Improvements to the user interface simplified data entry and reduced error potential.
+After completion of [GISH](https://gish.com) 2021, I was able to dedicate additional time toward improving my application. Further optimization brought execution time down to a couple minutes. Improvements to the user interface simplified data entry and reduced error potential. It was shared here once I felt someone other than myself could find it useful.
